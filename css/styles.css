@@ -1,0 +1,47 @@
+.title {
+	text-align: center;
+	background-color: black;
+	color: red;
+}
+ol {
+	list-style: none;
+}
+.link {
+	background-color: blue;
+	color: white;
+}
+.link2 {
+	background-color: brown;
+	color: yellow;
+}
+.link3 {
+	background-color: tomato;
+	color: black;
+}
+.link4 {
+	background-color: black;
+	color: white;
+}
+.link5 {
+	background-color: red;
+	color: black;
+}
+.link6 {
+	color: red;
+}
+.link7 {
+	background-color: chocolate;
+	color: gold;
+}
+.box {
+	background-color: gold;
+	color: black;
+}
+.img{display: flex; gap: 50px; list-style: none;}
+div{background-color: slategrey;}
+span{color:black;background-color: slategrey;}
+.video{display: flex;gap: 30px;list-style: none;}
+*{background-color: bisque;}
+.text1000{text-align: justify;}
+.foto1{margin: 20px; float: left;}
+.foto2{margin: 20px; float: right;}
